@@ -1,0 +1,30 @@
+{
+  "name": "presentkim/identifier-utils",
+  "description": "Library that helps register custom items and entities on axolotl-pm/PocketMine-MP (PocketMine-MP 5 string identifiers)",
+  "type": "library",
+  "license": "LGPL-3.0-or-later",
+  "require": {
+    "php": "^8.4",
+    "pocketmine/pocketmine-mp": "^5.0"
+  },
+  "require-dev": {
+    "axolotl-pm/pocketmine-mp": "^5.51",
+    "phpunit/phpunit": "^12.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "kim\\present\\utils\\identifier\\": "src/kim/present/utils/identifier/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "kim\\present\\utils\\identifier\\tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit"
+  },
+  "config": {
+    "sort-packages": true
+  }
+}
